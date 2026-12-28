@@ -1,0 +1,22 @@
+{
+  "Pillow": {
+    "version": "13.0.0",
+    "count": 132,
+    "sha256": "6fe74714c130187a81c92158f15bc711b1f8be5acbddd712c982d8f9bab12420"
+  },
+  "reportlab": {
+    "version": "4.4.10",
+    "count": 191,
+    "sha256": "c55396fe15b01caccffde6e0257e1d9168afbc71b4a9cf999932e6b53aceed40"
+  },
+  "lxml": {
+    "version": "6.1.1",
+    "count": 168,
+    "sha256": "7fffaa66b33acaaf7617dc0c0bb323a0da61a5af7fcf4572a7f90b4a13e44d43"
+  },
+  "charset-normalizer": {
+    "version": "3.5.3",
+    "count": 15,
+    "sha256": "b2c97448bd2da7eefdb81f2b089f716eb5afb9e93900a0d6493be14e42a53ef5"
+  }
+}

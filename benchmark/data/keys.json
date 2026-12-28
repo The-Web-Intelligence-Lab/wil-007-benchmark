@@ -1,0 +1,1619 @@
+[
+ {
+  "box": [
+   620,
+   366,
+   325,
+   68
+  ],
+  "clip": [
+   50,
+   50,
+   980,
+   580
+  ],
+  "column": 2,
+  "crop": "a972a7fb605dc1d5706bdcf1f643f96ba35b91b217b7a6e6d6c3e8b5c1b260a3",
+  "currency": "GBP",
+  "date": "2025-01-02",
+  "full": "bdc968ed4d1d296b8a578fdf07ced78f467ade0a3e45451943f44870504810f1",
+  "head": [
+   "Region",
+   "Prior",
+   "Closing"
+  ],
+  "id": "bcd91e69ef34a85f",
+  "meta": "Effective 2025-01-02    GBP millions",
+  "note": "Rates as printed.",
+  "path": [
+   "Closing"
+  ],
+  "question": "What is the closing amount for South?",
+  "row": 2,
+  "rows": [
+   [
+    "North",
+    "692.37",
+    "731.32"
+   ],
+   [
+    "Central",
+    "866.18",
+    "401.78"
+   ],
+   [
+    "South",
+    "147.86",
+    "641.26"
+   ]
+  ],
+  "stratum": 0,
+  "title": "Settlement report 2000",
+  "unit": "millions",
+  "value": "641.26"
+ },
+ {
+  "box": [
+   620,
+   366,
+   325,
+   68
+  ],
+  "clip": [
+   50,
+   50,
+   980,
+   580
+  ],
+  "column": 2,
+  "crop": "1decb825b4d822407dde97c5002648e3853397c2107307e9df2a16c41e1ed13a",
+  "currency": "GBP",
+  "date": "2026-09-05",
+  "full": "2ae568f465fe22c6f9a0dc723147c6284df74239164f24f33ff35cf391c41763",
+  "head": [
+   "Region",
+   "Prior",
+   "Closing"
+  ],
+  "id": "5849bdf8cab2a93d",
+  "meta": "Effective 2026-09-05    GBP units",
+  "note": "Negative amounts indicate losses.",
+  "path": [
+   "Closing"
+  ],
+  "question": "What is the closing amount for South?",
+  "row": 2,
+  "rows": [
+   [
+    "North",
+    "361.91",
+    "848.84"
+   ],
+   [
+    "Central",
+    "576.01",
+    "360.30"
+   ],
+   [
+    "South",
+    "927.49",
+    "\u2212860.59"
+   ]
+  ],
+  "stratum": 1,
+  "title": "Settlement report 2001",
+  "unit": "units",
+  "value": "\u2212860.59"
+ },
+ {
+  "box": [
+   620,
+   298,
+   325,
+   68
+  ],
+  "clip": [
+   50,
+   50,
+   980,
+   580
+  ],
+  "column": 2,
+  "crop": "d667eab882f3d49d924fe69d3758e042e663af41f01444d05ebd3a1ff7493b19",
+  "currency": "CAD",
+  "date": "2025-10-14",
+  "full": "58db8c4e5600d02a05f4b0e765376ff7e6f609ff320fedf88dfff21b0a7fde27",
+  "head": [
+   "Region",
+   "Prior",
+   "Closing"
+  ],
+  "id": "f1b65f77dcf2ef6f",
+  "meta": "Effective 2025-10-14    CAD millions",
+  "note": "Parentheses indicate a loss.",
+  "path": [
+   "Closing"
+  ],
+  "question": "What is the closing amount for Central?",
+  "row": 1,
+  "rows": [
+   [
+    "North",
+    "583.37",
+    "132.27"
+   ],
+   [
+    "Central",
+    "541.94",
+    "(813.14)"
+   ],
+   [
+    "South",
+    "596.60",
+    "107.88"
+   ]
+  ],
+  "stratum": 2,
+  "title": "Settlement report 2002",
+  "unit": "millions",
+  "value": "(813.14)"
+ },
+ {
+  "box": [
+   620,
+   366,
+   325,
+   68
+  ],
+  "clip": [
+   50,
+   50,
+   980,
+   580
+  ],
+  "column": 2,
+  "crop": "85d617cd7e46213ffa75eb737ec56e45299f042eff5ccc462b2bacb180a43308",
+  "currency": "EUR",
+  "date": "2026-04-10",
+  "full": "f06684426ae2f419681410a326e6687e597464f482b165db427cfad6f72af949",
+  "head": [
+   "Region",
+   "Prior",
+   "Closing"
+  ],
+  "id": "97b2393664465a0a",
+  "meta": "Effective 2026-04-10    EUR units",
+  "note": "Unchanged amounts are repeated.",
+  "path": [
+   "Closing"
+  ],
+  "question": "What is the closing amount for South?",
+  "row": 2,
+  "rows": [
+   [
+    "North",
+    "874.41",
+    "441.69"
+   ],
+   [
+    "Central",
+    "399.02",
+    "789.34"
+   ],
+   [
+    "South",
+    "8.83",
+    "8.83"
+   ]
+  ],
+  "stratum": 3,
+  "title": "Settlement report 2003",
+  "unit": "units",
+  "value": "8.83"
+ },
+ {
+  "box": [
+   643,
+   298,
+   302,
+   68
+  ],
+  "clip": [
+   50,
+   50,
+   980,
+   580
+  ],
+  "column": 3,
+  "crop": "dfb6c7ad414a95585cf006df2f7402add2e6f03ed12dd1cbc8c15a1c524614fb",
+  "currency": "GBP",
+  "date": "2026-03-02",
+  "full": "8790663f9faff282aa5ee66d254d6b583da261c765bdff4b319b08cfe575ff52",
+  "head": [
+   "Region",
+   "Prior",
+   "",
+   "Closing"
+  ],
+  "id": "1b129c05e440873c",
+  "meta": "Effective 2026-03-02    GBP units",
+  "note": "Blank column reserved.",
+  "path": [
+   "Closing"
+  ],
+  "question": "What is the closing amount for Central?",
+  "row": 1,
+  "rows": [
+   [
+    "North",
+    "166.81",
+    "",
+    "208.93"
+   ],
+   [
+    "Central",
+    "416.72",
+    "",
+    "703.62"
+   ],
+   [
+    "South",
+    "261.30",
+    "",
+    "703.15"
+   ]
+  ],
+  "stratum": 4,
+  "title": "Settlement report 2004",
+  "unit": "units",
+  "value": "703.62"
+ },
+ {
+  "box": [
+   620,
+   366,
+   325,
+   68
+  ],
+  "clip": [
+   50,
+   50,
+   980,
+   580
+  ],
+  "column": 2,
+  "crop": "61642202b1143261bd91948c97ce053f89601f01ecd365cbdb8f5c0220e813ec",
+  "currency": "GBP",
+  "date": "2026-10-14",
+  "full": "3889f060261665ed845cb7d461b25305a781014a52f0ba9c33b1ee75a488997d",
+  "head": [
+   "Region",
+   "Prior",
+   "Closing"
+  ],
+  "id": "c962787790edd27f",
+  "meta": "Effective 2026-10-14    GBP thousands",
+  "note": "Decimal comma applies.",
+  "path": [
+   "Closing"
+  ],
+  "question": "What is the closing amount for South?",
+  "row": 2,
+  "rows": [
+   [
+    "North",
+    "136,24",
+    "782,44"
+   ],
+   [
+    "Central",
+    "864,63",
+    "10,74"
+   ],
+   [
+    "South",
+    "56,99",
+    "620,20"
+   ]
+  ],
+  "stratum": 5,
+  "title": "Settlement report 2005",
+  "unit": "thousands",
+  "value": "620,20"
+ },
+ {
+  "box": [
+   620,
+   391,
+   325,
+   68
+  ],
+  "clip": [
+   50,
+   50,
+   980,
+   580
+  ],
+  "column": 2,
+  "crop": "91aa789889880502a834ca9f12eaae88bd2103450b82b428a6622d6675b40ea8",
+  "currency": "USD",
+  "date": "2025-11-20",
+  "full": "0d4d58b3a457ad548807fdba07e44f2087dd82d6afb620f58278d4b686ca6e0d",
+  "head": [
+   "Region",
+   "Prior",
+   "Closing"
+  ],
+  "id": "adb934ed2f058931",
+  "meta": "Effective 2025-11-20    USD millions",
+  "note": "All amounts are provisional.",
+  "path": [
+   "Settlement",
+   "Closing"
+  ],
+  "question": "What is the closing amount for South?",
+  "row": 2,
+  "rows": [
+   [
+    "North",
+    "124.43",
+    "383.63"
+   ],
+   [
+    "Central",
+    "417.27",
+    "297.40"
+   ],
+   [
+    "South",
+    "281.79",
+    "481.54"
+   ]
+  ],
+  "stratum": 6,
+  "title": "Settlement report 2006",
+  "unit": "millions",
+  "value": "481.54"
+ },
+ {
+  "box": [
+   620,
+   230,
+   325,
+   68
+  ],
+  "clip": [
+   50,
+   50,
+   980,
+   580
+  ],
+  "column": 2,
+  "crop": "d1399e9683eb51c9264d3329ef88c6f7c854605fd7fa53cd96d2b269c6a52c02",
+  "currency": "GBP",
+  "date": "2025-07-25",
+  "full": "9f1c38fa32b57f967852332753cb8bc827ff3b3e169440725e9ce983d3ff8406",
+  "head": [
+   "Region",
+   "Prior",
+   "Closing"
+  ],
+  "id": "58de125093246207",
+  "meta": "Effective 2025-07-25    GBP units",
+  "note": "Negative amounts indicate losses.",
+  "path": [
+   "Closing"
+  ],
+  "question": "What is the closing amount for North?",
+  "row": 0,
+  "rows": [
+   [
+    "North",
+    "385.57",
+    "-435.10"
+   ],
+   [
+    "Central",
+    "675.05",
+    "454.37"
+   ],
+   [
+    "South",
+    "803.40",
+    "108.62"
+   ]
+  ],
+  "stratum": 7,
+  "title": "Settlement report 2007",
+  "unit": "units",
+  "value": "-435.10"
+ },
+ {
+  "box": [
+   643,
+   298,
+   302,
+   68
+  ],
+  "clip": [
+   50,
+   50,
+   980,
+   580
+  ],
+  "column": 3,
+  "crop": "da10bf9927fdcfe68abb13f444b3af7ec0a74afcdd09e686dd92d135579e1f26",
+  "currency": "USD",
+  "date": "2025-01-16",
+  "full": "43340c4578832ba67431544fe9aa9a0eeb4091915417f54e1cd071d0436c405f",
+  "head": [
+   "Region",
+   "Prior",
+   "",
+   "Closing"
+  ],
+  "id": "3f8634a8c5f66ed8",
+  "meta": "Effective 2025-01-16    USD units",
+  "note": "Rates as printed.",
+  "path": [
+   "Closing"
+  ],
+  "question": "What is the closing amount for Central?",
+  "row": 1,
+  "rows": [
+   [
+    "North",
+    "138.53",
+    "",
+    "192.06"
+   ],
+   [
+    "Central",
+    "197.49",
+    "",
+    "507.58"
+   ],
+   [
+    "South",
+    "36.20",
+    "",
+    "893.04"
+   ]
+  ],
+  "stratum": 8,
+  "title": "Settlement report 2008",
+  "unit": "units",
+  "value": "507.58"
+ },
+ {
+  "box": [
+   355,
+   230,
+   265,
+   68
+  ],
+  "clip": [
+   50,
+   50,
+   980,
+   580
+  ],
+  "column": 1,
+  "crop": "c079cc7ca804e00a6d023e5d33f30b3a488d503e075140b2f23cbaf68aa980fb",
+  "currency": "USD",
+  "date": "2025-11-09",
+  "full": "51fc5e52d96ab1b069eadab555f5cd0d122d5820fc8fe43688331d47e9aed69b",
+  "head": [
+   "Region",
+   "Closing",
+   "Prior"
+  ],
+  "id": "fab1d59327252906",
+  "meta": "Effective 2025-11-09    USD millions",
+  "note": "Closing appears before Prior.",
+  "path": [
+   "Closing"
+  ],
+  "question": "What is the closing amount for West?",
+  "row": 0,
+  "rows": [
+   [
+    "West",
+    "962.77",
+    "706.02"
+   ],
+   [
+    "East",
+    "753.05",
+    "60.53"
+   ],
+   [
+    "Coastal",
+    "431.90",
+    "372.43"
+   ]
+  ],
+  "stratum": 9,
+  "title": "Settlement report 2009",
+  "unit": "millions",
+  "value": "962.77"
+ },
+ {
+  "box": [
+   620,
+   366,
+   325,
+   68
+  ],
+  "clip": [
+   50,
+   50,
+   980,
+   580
+  ],
+  "column": 2,
+  "crop": "bb77813df827fbe0b67d6e2dbfd8995212214711ae53e6eae0adb651efb47b0c",
+  "currency": "GBP",
+  "date": "2025-10-23",
+  "full": "9872755303458d4c3546fe49c7a8a66d529ea31525b9d90155c3413622f3c5f8",
+  "head": [
+   "Region",
+   "Prior",
+   "Closing"
+  ],
+  "id": "c466003c3e3d649a",
+  "meta": "Effective 2025-10-23    GBP millions",
+  "note": "Rates as printed.",
+  "path": [
+   "Closing"
+  ],
+  "question": "What is the closing amount for South?",
+  "row": 2,
+  "rows": [
+   [
+    "North",
+    "660.38",
+    "397.66"
+   ],
+   [
+    "Central",
+    "384.77",
+    "49.98"
+   ],
+   [
+    "South",
+    "551.37",
+    "274.85"
+   ]
+  ],
+  "stratum": 0,
+  "title": "Settlement report 2010",
+  "unit": "millions",
+  "value": "274.85"
+ },
+ {
+  "box": [
+   620,
+   298,
+   325,
+   68
+  ],
+  "clip": [
+   50,
+   50,
+   980,
+   580
+  ],
+  "column": 2,
+  "crop": "b79cfbae1302bbe9156475a4ea8df38d831132564334d435d96e3eacb4dcba4e",
+  "currency": "CAD",
+  "date": "2026-02-06",
+  "full": "6f5226bcda4fbc9a3065c721b43e840b67ec9d4090f360285438c7030a4641d2",
+  "head": [
+   "Region",
+   "Prior",
+   "Closing"
+  ],
+  "id": "5c79efb457cb56db",
+  "meta": "Effective 2026-02-06    CAD thousands",
+  "note": "Negative amounts indicate losses.",
+  "path": [
+   "Closing"
+  ],
+  "question": "What is the closing amount for Central?",
+  "row": 1,
+  "rows": [
+   [
+    "North",
+    "228.06",
+    "3.34"
+   ],
+   [
+    "Central",
+    "19.21",
+    "\u2212916.79"
+   ],
+   [
+    "South",
+    "177.66",
+    "392.21"
+   ]
+  ],
+  "stratum": 1,
+  "title": "Settlement report 2011",
+  "unit": "thousands",
+  "value": "\u2212916.79"
+ },
+ {
+  "box": [
+   620,
+   366,
+   325,
+   68
+  ],
+  "clip": [
+   50,
+   50,
+   980,
+   580
+  ],
+  "column": 2,
+  "crop": "6381b71c101cfc7600e983246dc04ce4384ca4b55671ad7904c673c70b356cc1",
+  "currency": "CAD",
+  "date": "2026-06-17",
+  "full": "c4d44bdfb476fea84c3db20eff342e24dbe0f6eab98d771a762226d9982790e8",
+  "head": [
+   "Region",
+   "Prior",
+   "Closing"
+  ],
+  "id": "9bc1302eba9200f3",
+  "meta": "Effective 2026-06-17    CAD millions",
+  "note": "Parentheses indicate a loss.",
+  "path": [
+   "Closing"
+  ],
+  "question": "What is the closing amount for South?",
+  "row": 2,
+  "rows": [
+   [
+    "North",
+    "22.13",
+    "569.62"
+   ],
+   [
+    "Central",
+    "637.25",
+    "389.12"
+   ],
+   [
+    "South",
+    "281.15",
+    "(608.81)"
+   ]
+  ],
+  "stratum": 2,
+  "title": "Settlement report 2012",
+  "unit": "millions",
+  "value": "(608.81)"
+ },
+ {
+  "box": [
+   620,
+   230,
+   325,
+   68
+  ],
+  "clip": [
+   50,
+   50,
+   980,
+   580
+  ],
+  "column": 2,
+  "crop": "1ff7a63c88c66d06b1cee2745dfe02700ff967aaf34c962ac344b5177f185702",
+  "currency": "CAD",
+  "date": "2025-03-15",
+  "full": "731357b398d305010253a43d17813fda3573d807667dfd5dffaf7749b5b94c9e",
+  "head": [
+   "Region",
+   "Prior",
+   "Closing"
+  ],
+  "id": "fda33996cff40fee",
+  "meta": "Effective 2025-03-15    CAD units",
+  "note": "Unchanged amounts are repeated.",
+  "path": [
+   "Closing"
+  ],
+  "question": "What is the closing amount for North?",
+  "row": 0,
+  "rows": [
+   [
+    "North",
+    "710.66",
+    "710.66"
+   ],
+   [
+    "Central",
+    "480.76",
+    "603.08"
+   ],
+   [
+    "South",
+    "764.20",
+    "911.50"
+   ]
+  ],
+  "stratum": 3,
+  "title": "Settlement report 2013",
+  "unit": "units",
+  "value": "710.66"
+ },
+ {
+  "box": [
+   643,
+   230,
+   302,
+   68
+  ],
+  "clip": [
+   50,
+   50,
+   980,
+   580
+  ],
+  "column": 3,
+  "crop": "55f26739dc5068f79497d5e90c508b68a9df8f02d6421c8fe55ab6e48eaa73a2",
+  "currency": "USD",
+  "date": "2025-12-08",
+  "full": "589df0c6d549876ea09c7a4a4ccd7903742b127e4f0a5391273aae4d5f040733",
+  "head": [
+   "Region",
+   "Prior",
+   "",
+   "Closing"
+  ],
+  "id": "fa2e9f066b464785",
+  "meta": "Effective 2025-12-08    USD millions",
+  "note": "Blank column reserved.",
+  "path": [
+   "Closing"
+  ],
+  "question": "What is the closing amount for North?",
+  "row": 0,
+  "rows": [
+   [
+    "North",
+    "74.76",
+    "",
+    "633.03"
+   ],
+   [
+    "Central",
+    "343.40",
+    "",
+    "189.23"
+   ],
+   [
+    "South",
+    "184.35",
+    "",
+    "968.78"
+   ]
+  ],
+  "stratum": 4,
+  "title": "Settlement report 2014",
+  "unit": "millions",
+  "value": "633.03"
+ },
+ {
+  "box": [
+   620,
+   366,
+   325,
+   68
+  ],
+  "clip": [
+   50,
+   50,
+   980,
+   580
+  ],
+  "column": 2,
+  "crop": "fbe364bdf5abcf584e788f4eed374a937b4873cfb7209e2a7e22f944a01bd39b",
+  "currency": "GBP",
+  "date": "2025-04-01",
+  "full": "25539ac5e741833769d0b69330ba3f9ace1baf76fe8f23b18b09a840efa9ba45",
+  "head": [
+   "Region",
+   "Prior",
+   "Closing"
+  ],
+  "id": "50df5edbb7096338",
+  "meta": "Effective 2025-04-01    GBP millions",
+  "note": "Decimal comma applies.",
+  "path": [
+   "Closing"
+  ],
+  "question": "What is the closing amount for South?",
+  "row": 2,
+  "rows": [
+   [
+    "North",
+    "709,66",
+    "937,48"
+   ],
+   [
+    "Central",
+    "589,29",
+    "555,35"
+   ],
+   [
+    "South",
+    "280,24",
+    "981,96"
+   ]
+  ],
+  "stratum": 5,
+  "title": "Settlement report 2015",
+  "unit": "millions",
+  "value": "981,96"
+ },
+ {
+  "box": [
+   620,
+   255,
+   325,
+   68
+  ],
+  "clip": [
+   50,
+   50,
+   980,
+   580
+  ],
+  "column": 2,
+  "crop": "df829f0d873b8a5315cba933aeec93505953410f3125d27a39c69a8772ac799b",
+  "currency": "GBP",
+  "date": "2025-07-13",
+  "full": "0140b63571d22bd2a5eeb76331f5d2687f2e82bd4fdeef1a260419064ecb487f",
+  "head": [
+   "Region",
+   "Prior",
+   "Closing"
+  ],
+  "id": "ce2150e6777008dd",
+  "meta": "Effective 2025-07-13    GBP units",
+  "note": "All amounts are provisional.",
+  "path": [
+   "Settlement",
+   "Closing"
+  ],
+  "question": "What is the closing amount for North?",
+  "row": 0,
+  "rows": [
+   [
+    "North",
+    "134.61",
+    "886.97"
+   ],
+   [
+    "Central",
+    "522.05",
+    "535.14"
+   ],
+   [
+    "South",
+    "853.39",
+    "808.68"
+   ]
+  ],
+  "stratum": 6,
+  "title": "Settlement report 2016",
+  "unit": "units",
+  "value": "886.97"
+ },
+ {
+  "box": [
+   620,
+   298,
+   325,
+   68
+  ],
+  "clip": [
+   50,
+   50,
+   980,
+   580
+  ],
+  "column": 2,
+  "crop": "7db533092ade8bb814d16b14ccde6fc761dec1a9dde7dcbf2f02ac08ef1ba322",
+  "currency": "CAD",
+  "date": "2025-06-18",
+  "full": "b21d16887a8ce91f403c1e95764c8fe098b17ad67365ab686b4893fca850bf31",
+  "head": [
+   "Region",
+   "Prior",
+   "Closing"
+  ],
+  "id": "9849b6f9ba78335a",
+  "meta": "Effective 2025-06-18    CAD units",
+  "note": "Negative amounts indicate losses.",
+  "path": [
+   "Closing"
+  ],
+  "question": "What is the closing amount for Central?",
+  "row": 1,
+  "rows": [
+   [
+    "North",
+    "607.84",
+    "747.83"
+   ],
+   [
+    "Central",
+    "982.96",
+    "-501.68"
+   ],
+   [
+    "South",
+    "767.39",
+    "145.57"
+   ]
+  ],
+  "stratum": 7,
+  "title": "Settlement report 2017",
+  "unit": "units",
+  "value": "-501.68"
+ },
+ {
+  "box": [
+   643,
+   366,
+   302,
+   68
+  ],
+  "clip": [
+   50,
+   50,
+   980,
+   580
+  ],
+  "column": 3,
+  "crop": "ebcb6ab357d148355bca9a810734a7beee5dca76dfd61a7afe20db85e58f120d",
+  "currency": "CAD",
+  "date": "2026-08-07",
+  "full": "e4e81be5eb94cf2c5265032028ca411abbd2ca059bba291e2455da4587cdb882",
+  "head": [
+   "Region",
+   "Prior",
+   "",
+   "Closing"
+  ],
+  "id": "bccbcdf5829bbde4",
+  "meta": "Effective 2026-08-07    CAD millions",
+  "note": "Rates as printed.",
+  "path": [
+   "Closing"
+  ],
+  "question": "What is the closing amount for South?",
+  "row": 2,
+  "rows": [
+   [
+    "North",
+    "443.59",
+    "",
+    "568.92"
+   ],
+   [
+    "Central",
+    "178.77",
+    "",
+    "40.52"
+   ],
+   [
+    "South",
+    "514.53",
+    "",
+    "671.25"
+   ]
+  ],
+  "stratum": 8,
+  "title": "Settlement report 2018",
+  "unit": "millions",
+  "value": "671.25"
+ },
+ {
+  "box": [
+   355,
+   298,
+   265,
+   68
+  ],
+  "clip": [
+   50,
+   50,
+   980,
+   580
+  ],
+  "column": 1,
+  "crop": "de7bd2736e37cc996f849726864e2eac7a33473049d6141b6b61e8b118ac7abf",
+  "currency": "GBP",
+  "date": "2025-02-04",
+  "full": "251635ff19e04c04c18cbb5793a559719d7fc6a35180a59af23bdbcbde60a74e",
+  "head": [
+   "Region",
+   "Closing",
+   "Prior"
+  ],
+  "id": "3ea83c51e9cefb60",
+  "meta": "Effective 2025-02-04    GBP units",
+  "note": "Closing appears before Prior.",
+  "path": [
+   "Closing"
+  ],
+  "question": "What is the closing amount for East?",
+  "row": 1,
+  "rows": [
+   [
+    "West",
+    "575.28",
+    "673.58"
+   ],
+   [
+    "East",
+    "660.43",
+    "224.58"
+   ],
+   [
+    "Coastal",
+    "981.89",
+    "399.96"
+   ]
+  ],
+  "stratum": 9,
+  "title": "Settlement report 2019",
+  "unit": "units",
+  "value": "660.43"
+ },
+ {
+  "box": [
+   620,
+   230,
+   325,
+   68
+  ],
+  "clip": [
+   50,
+   50,
+   980,
+   580
+  ],
+  "column": 2,
+  "crop": "eaa134b8bf5df78c26d2bc54d640bdb6c705637e195743f3532db9ea2878ba59",
+  "currency": "EUR",
+  "date": "2026-06-29",
+  "full": "71ab79d0a4b65a9811428d9da57f53077410adfa8826be73cc7601617cfeab60",
+  "head": [
+   "Region",
+   "Prior",
+   "Closing"
+  ],
+  "id": "d3c0b4319bffcc67",
+  "meta": "Effective 2026-06-29    EUR thousands",
+  "note": "Rates as printed.",
+  "path": [
+   "Closing"
+  ],
+  "question": "What is the closing amount for North?",
+  "row": 0,
+  "rows": [
+   [
+    "North",
+    "330.97",
+    "962.35"
+   ],
+   [
+    "Central",
+    "977.89",
+    "502.49"
+   ],
+   [
+    "South",
+    "498.69",
+    "821.16"
+   ]
+  ],
+  "stratum": 0,
+  "title": "Settlement report 2020",
+  "unit": "thousands",
+  "value": "962.35"
+ },
+ {
+  "box": [
+   620,
+   366,
+   325,
+   68
+  ],
+  "clip": [
+   50,
+   50,
+   980,
+   580
+  ],
+  "column": 2,
+  "crop": "3245afa7a3970618d09e1990dc8e7e00eb3f3b652779a4746e1b9ca48d4e7b02",
+  "currency": "USD",
+  "date": "2026-09-10",
+  "full": "556ede7d7d912d588fb4cb521f41f83a3b1982568c68d31af0e67b11bf080fc0",
+  "head": [
+   "Region",
+   "Prior",
+   "Closing"
+  ],
+  "id": "d8dec0096625e2d7",
+  "meta": "Effective 2026-09-10    USD thousands",
+  "note": "Negative amounts indicate losses.",
+  "path": [
+   "Closing"
+  ],
+  "question": "What is the closing amount for South?",
+  "row": 2,
+  "rows": [
+   [
+    "North",
+    "754.05",
+    "920.23"
+   ],
+   [
+    "Central",
+    "783.26",
+    "644.98"
+   ],
+   [
+    "South",
+    "588.46",
+    "\u2212641.17"
+   ]
+  ],
+  "stratum": 1,
+  "title": "Settlement report 2021",
+  "unit": "thousands",
+  "value": "\u2212641.17"
+ },
+ {
+  "box": [
+   620,
+   366,
+   325,
+   68
+  ],
+  "clip": [
+   50,
+   50,
+   980,
+   580
+  ],
+  "column": 2,
+  "crop": "cc44daa5490fc4fef4d1d3f6ef286db18e7dad126bb01771bd96232a6cf8737a",
+  "currency": "GBP",
+  "date": "2025-02-03",
+  "full": "1fe06cf50051211d2e6f6545adc316a591162b3ffc5a75cf3ce9cf1706ac079b",
+  "head": [
+   "Region",
+   "Prior",
+   "Closing"
+  ],
+  "id": "245213ce3db18874",
+  "meta": "Effective 2025-02-03    GBP units",
+  "note": "Parentheses indicate a loss.",
+  "path": [
+   "Closing"
+  ],
+  "question": "What is the closing amount for South?",
+  "row": 2,
+  "rows": [
+   [
+    "North",
+    "326.31",
+    "595.29"
+   ],
+   [
+    "Central",
+    "374.58",
+    "881.60"
+   ],
+   [
+    "South",
+    "435.04",
+    "(460.36)"
+   ]
+  ],
+  "stratum": 2,
+  "title": "Settlement report 2022",
+  "unit": "units",
+  "value": "(460.36)"
+ },
+ {
+  "box": [
+   620,
+   230,
+   325,
+   68
+  ],
+  "clip": [
+   50,
+   50,
+   980,
+   580
+  ],
+  "column": 2,
+  "crop": "22707c81dac5c655dfbc9f6845b05c36606a6b7f52fdab7fcadfd5ca77805e44",
+  "currency": "CAD",
+  "date": "2026-05-16",
+  "full": "81cf351551325c6d3027b76f9e249f3582902ff67754b6b994c9b71b020a44df",
+  "head": [
+   "Region",
+   "Prior",
+   "Closing"
+  ],
+  "id": "a7008fda7414ecfc",
+  "meta": "Effective 2026-05-16    CAD units",
+  "note": "Unchanged amounts are repeated.",
+  "path": [
+   "Closing"
+  ],
+  "question": "What is the closing amount for North?",
+  "row": 0,
+  "rows": [
+   [
+    "North",
+    "814.38",
+    "814.38"
+   ],
+   [
+    "Central",
+    "543.10",
+    "392.56"
+   ],
+   [
+    "South",
+    "407.48",
+    "558.32"
+   ]
+  ],
+  "stratum": 3,
+  "title": "Settlement report 2023",
+  "unit": "units",
+  "value": "814.38"
+ },
+ {
+  "box": [
+   643,
+   230,
+   302,
+   68
+  ],
+  "clip": [
+   50,
+   50,
+   980,
+   580
+  ],
+  "column": 3,
+  "crop": "e7444cd7f105488069ab29ea2262938145ddb1cc1fc205f5c464e0077d0ba9fd",
+  "currency": "GBP",
+  "date": "2026-10-14",
+  "full": "b43974ea1f08b6bb139bbcd05ca27d4ba27b47281b284d8d9488ba6379d2ba5e",
+  "head": [
+   "Region",
+   "Prior",
+   "",
+   "Closing"
+  ],
+  "id": "0663da9587fb76c1",
+  "meta": "Effective 2026-10-14    GBP thousands",
+  "note": "Blank column reserved.",
+  "path": [
+   "Closing"
+  ],
+  "question": "What is the closing amount for North?",
+  "row": 0,
+  "rows": [
+   [
+    "North",
+    "686.18",
+    "",
+    "595.90"
+   ],
+   [
+    "Central",
+    "446.10",
+    "",
+    "671.35"
+   ],
+   [
+    "South",
+    "293.94",
+    "",
+    "817.82"
+   ]
+  ],
+  "stratum": 4,
+  "title": "Settlement report 2024",
+  "unit": "thousands",
+  "value": "595.90"
+ },
+ {
+  "box": [
+   620,
+   298,
+   325,
+   68
+  ],
+  "clip": [
+   50,
+   50,
+   980,
+   580
+  ],
+  "column": 2,
+  "crop": "9dbf624cc849ffb74b7f1ca82b2ad10174951cc4724677b4b7e1a34e0ad58ca9",
+  "currency": "EUR",
+  "date": "2025-04-17",
+  "full": "b9c459ea23519a5ac88152c79dfe2a7df4270a9a929e37c52a9d31ac4152f1c6",
+  "head": [
+   "Region",
+   "Prior",
+   "Closing"
+  ],
+  "id": "c4c573ea6d5b6f0a",
+  "meta": "Effective 2025-04-17    EUR millions",
+  "note": "Decimal comma applies.",
+  "path": [
+   "Closing"
+  ],
+  "question": "What is the closing amount for Central?",
+  "row": 1,
+  "rows": [
+   [
+    "North",
+    "84,48",
+    "821,78"
+   ],
+   [
+    "Central",
+    "680,58",
+    "692,09"
+   ],
+   [
+    "South",
+    "261,18",
+    "16,07"
+   ]
+  ],
+  "stratum": 5,
+  "title": "Settlement report 2025",
+  "unit": "millions",
+  "value": "692,09"
+ },
+ {
+  "box": [
+   620,
+   323,
+   325,
+   68
+  ],
+  "clip": [
+   50,
+   50,
+   980,
+   580
+  ],
+  "column": 2,
+  "crop": "43469c57549a0d546113510007367e703b6b1e70212b6b9dd99afa97629d793a",
+  "currency": "USD",
+  "date": "2026-07-08",
+  "full": "567f900fb7efc1ed56da5dc02523b4de4b3737bf34a4434666af99646ccd79cb",
+  "head": [
+   "Region",
+   "Prior",
+   "Closing"
+  ],
+  "id": "42757602ff90d19d",
+  "meta": "Effective 2026-07-08    USD millions",
+  "note": "All amounts are provisional.",
+  "path": [
+   "Settlement",
+   "Closing"
+  ],
+  "question": "What is the closing amount for Central?",
+  "row": 1,
+  "rows": [
+   [
+    "North",
+    "722.17",
+    "306.32"
+   ],
+   [
+    "Central",
+    "536.41",
+    "215.27"
+   ],
+   [
+    "South",
+    "331.73",
+    "691.53"
+   ]
+  ],
+  "stratum": 6,
+  "title": "Settlement report 2026",
+  "unit": "millions",
+  "value": "215.27"
+ },
+ {
+  "box": [
+   620,
+   366,
+   325,
+   68
+  ],
+  "clip": [
+   50,
+   50,
+   980,
+   580
+  ],
+  "column": 2,
+  "crop": "69646fe1f494164f6546fa46ced5dcccb9b2cf772b289e57569e62eef9192b3f",
+  "currency": "EUR",
+  "date": "2026-01-12",
+  "full": "e0fa237fb838a23cccababd343edf477ef2219111e79b0a8338cb645040194af",
+  "head": [
+   "Region",
+   "Prior",
+   "Closing"
+  ],
+  "id": "5aba496d69da6bbe",
+  "meta": "Effective 2026-01-12    EUR millions",
+  "note": "Negative amounts indicate losses.",
+  "path": [
+   "Closing"
+  ],
+  "question": "What is the closing amount for South?",
+  "row": 2,
+  "rows": [
+   [
+    "North",
+    "925.17",
+    "841.31"
+   ],
+   [
+    "Central",
+    "988.81",
+    "88.03"
+   ],
+   [
+    "South",
+    "92.09",
+    "-342.72"
+   ]
+  ],
+  "stratum": 7,
+  "title": "Settlement report 2027",
+  "unit": "millions",
+  "value": "-342.72"
+ },
+ {
+  "box": [
+   643,
+   230,
+   302,
+   68
+  ],
+  "clip": [
+   50,
+   50,
+   980,
+   580
+  ],
+  "column": 3,
+  "crop": "9804485242fb1f850da73bace11676913a7ecd0e172decd8b9918dd43a4d20cb",
+  "currency": "USD",
+  "date": "2026-04-20",
+  "full": "aca00cf6f9b91bb2560814b27c473c83430a4cca08643a7796304f2334a39033",
+  "head": [
+   "Region",
+   "Prior",
+   "",
+   "Closing"
+  ],
+  "id": "ecd7c2525be9a4a3",
+  "meta": "Effective 2026-04-20    USD thousands",
+  "note": "Rates as printed.",
+  "path": [
+   "Closing"
+  ],
+  "question": "What is the closing amount for North?",
+  "row": 0,
+  "rows": [
+   [
+    "North",
+    "529.99",
+    "",
+    "630.28"
+   ],
+   [
+    "Central",
+    "539.45",
+    "",
+    "620.19"
+   ],
+   [
+    "South",
+    "674.00",
+    "",
+    "765.86"
+   ]
+  ],
+  "stratum": 8,
+  "title": "Settlement report 2028",
+  "unit": "thousands",
+  "value": "630.28"
+ },
+ {
+  "box": [
+   355,
+   230,
+   265,
+   68
+  ],
+  "clip": [
+   50,
+   50,
+   980,
+   580
+  ],
+  "column": 1,
+  "crop": "ba49e222ccf8a6d0833b3cce72a164be3794023c68bbc47b66aff0698dc4d7f5",
+  "currency": "CAD",
+  "date": "2025-11-12",
+  "full": "73e3641d945020ea5a1c198b2ad85cb9a78562e29c392cacaeea5490c461a6db",
+  "head": [
+   "Region",
+   "Closing",
+   "Prior"
+  ],
+  "id": "79c96892332f1b30",
+  "meta": "Effective 2025-11-12    CAD units",
+  "note": "Closing appears before Prior.",
+  "path": [
+   "Closing"
+  ],
+  "question": "What is the closing amount for West?",
+  "row": 0,
+  "rows": [
+   [
+    "West",
+    "770.76",
+    "233.24"
+   ],
+   [
+    "East",
+    "891.61",
+    "423.87"
+   ],
+   [
+    "Coastal",
+    "303.36",
+    "952.53"
+   ]
+  ],
+  "stratum": 9,
+  "title": "Settlement report 2029",
+  "unit": "units",
+  "value": "770.76"
+ }
+]

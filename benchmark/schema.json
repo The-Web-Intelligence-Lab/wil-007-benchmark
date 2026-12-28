@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "WIL-007 v2 controlled observation",
+  "type": "object",
+  "required": ["id","engine","variant","input","cold"],
+  "properties": {
+    "id":{"type":"string","pattern":"^[0-9a-f]{16}$"},
+    "engine":{"enum":["chromium","firefox","blood","lightpanda"]},
+    "variant":{"enum":["original","simple"]},
+    "input":{"$ref":"#/$defs/sha"},
+    "dom":{"type":"string","minLength":1},
+    "cold":{"type":"boolean"},
+    "ms":{"type":"number","exclusiveMinimum":0},
+    "rssKiB":{"type":"number","exclusiveMinimum":0},
+    "text":{"type":"string"},
+    "ax":{"type":"string"},
+    "full":{"$ref":"#/$defs/sha"},
+    "crop":{"$ref":"#/$defs/sha"},
+    "pdf":{"$ref":"#/$defs/sha"},
+    "boxes":{"type":"array","items":{"type":"array","items":{"type":"number"},"minItems":4,"maxItems":4}},
+    "error":{"type":"string","minLength":1},
+    "timeout":{"type":"boolean"}
+  },
+  "$defs":{"sha":{"type":"string","pattern":"^[0-9a-f]{64}$"}},
+  "anyOf":[{"required":["dom","ms","rssKiB"]},{"required":["error"]}]
+}

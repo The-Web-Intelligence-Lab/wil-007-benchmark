@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 950" width="1240" height="950" role="img" aria-labelledby="title desc">
+<title id="title">One amount, two ways to count</title>
+<desc id="desc">Reconstructed Central row. Closing is visible at index two. A blank source cell puts it at physical index three.</desc>
+<rect x="0" y="0" width="1240" height="950" fill="#f7f7ef"/>
+<text x="54" y="58" font-size="26" fill="#006558" font-family="Arial, sans-serif" font-weight="700">WIL-007    /    RECONSTRUCTION     +     ZERO-BASED INDICES</text>
+<text x="52" y="132" font-size="58" fill="#103244" font-family="Arial, sans-serif" font-weight="700">Where is the closing amount?</text>
+<text x="55" y="191" font-size="33" fill="#006558" font-family="Arial, sans-serif" font-weight="700">A   /   Visible text in the reader image</text>
+<text x="55" y="241" font-size="31" fill="#103244" font-family="Arial, sans-serif" font-weight="400">2025-01-16     USD units</text>
+<rect x="54" y="265" width="1130" height="71" fill="#dcebe8"/>
+<rect x="54" y="336" width="1130" height="80" fill="white"/>
+<text x="77" y="314" font-size="39" fill="#103244" font-family="Arial, sans-serif" font-weight="700">Region</text>
+<text x="77" y="391" font-size="40" fill="#103244" font-family="Arial, sans-serif" font-weight="400">Central</text>
+<text x="434" y="314" font-size="39" fill="#103244" font-family="Arial, sans-serif" font-weight="700">Prior</text>
+<text x="434" y="391" font-size="40" fill="#103244" font-family="Arial, sans-serif" font-weight="400">197.49</text>
+<text x="707" y="314" font-size="39" fill="#103244" font-family="Arial, sans-serif" font-weight="700"></text>
+<text x="707" y="391" font-size="40" fill="#893913" font-family="Arial, sans-serif" font-weight="400"></text>
+<text x="904" y="314" font-size="39" fill="#103244" font-family="Arial, sans-serif" font-weight="700">Closing</text>
+<text x="904" y="391" font-size="40" fill="#103244" font-family="Arial, sans-serif" font-weight="400">507.58</text>
+<rect x="54" y="590" width="1130" height="71" fill="#dcebe8"/>
+<rect x="54" y="661" width="1130" height="80" fill="white"/>
+<rect x="687" y="590" width="192" height="151" fill="#ffe3b3"/>
+<text x="77" y="789" font-size="29" fill="#006558" font-family="Arial, sans-serif" font-weight="400">Index 0</text>
+<text x="77" y="639" font-size="39" fill="#103244" font-family="Arial, sans-serif" font-weight="700">Region</text>
+<text x="77" y="716" font-size="40" fill="#103244" font-family="Arial, sans-serif" font-weight="400">Central</text>
+<rect x="413" y="590" width="2" height="151" fill="#7b9496"/>
+<text x="434" y="789" font-size="29" fill="#006558" font-family="Arial, sans-serif" font-weight="400">Index 1</text>
+<text x="434" y="639" font-size="39" fill="#103244" font-family="Arial, sans-serif" font-weight="700">Prior</text>
+<text x="434" y="716" font-size="40" fill="#103244" font-family="Arial, sans-serif" font-weight="400">197.49</text>
+<rect x="686" y="590" width="2" height="151" fill="#7b9496"/>
+<text x="707" y="789" font-size="29" fill="#893913" font-family="Arial, sans-serif" font-weight="400">Index 2</text>
+<text x="707" y="639" font-size="39" fill="#103244" font-family="Arial, sans-serif" font-weight="700"></text>
+<text x="707" y="716" font-size="40" fill="#893913" font-family="Arial, sans-serif" font-weight="400">empty</text>
+<rect x="883" y="590" width="2" height="151" fill="#7b9496"/>
+<text x="904" y="789" font-size="29" fill="#006558" font-family="Arial, sans-serif" font-weight="400">Index 3</text>
+<text x="904" y="639" font-size="39" fill="#103244" font-family="Arial, sans-serif" font-weight="700">Closing</text>
+<text x="904" y="716" font-size="40" fill="#103244" font-family="Arial, sans-serif" font-weight="400">507.58</text>
+<text x="55" y="474" font-size="36" fill="#103244" font-family="Arial, sans-serif" font-weight="700">OCR and vision model     507.58 USD     /     index 2</text>
+<text x="55" y="563" font-size="33" fill="#006558" font-family="Arial, sans-serif" font-weight="700">B   /   Authored grid with the empty cell revealed</text>
+<rect x="0" y="839" width="1240" height="111" fill="#103244"/>
+<text x="55" y="906" font-size="36" fill="white" font-family="Arial, sans-serif" font-weight="700">Source     507.58 USD     /     index 3     /     same heading</text>
+</svg>

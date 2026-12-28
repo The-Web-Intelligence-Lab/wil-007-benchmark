@@ -1,0 +1,192 @@
+{
+  "summary": [
+    {
+      "engine": "blood",
+      "variant": "original",
+      "n": 6,
+      "success": 6,
+      "wrong": 0,
+      "abstain": 0,
+      "timeout": 0,
+      "error": 0,
+      "text_available": 0,
+      "text_contains": 0,
+      "ax_available": 0,
+      "ax_contains": 0,
+      "full": 0,
+      "pdf": 0
+    },
+    {
+      "engine": "blood",
+      "variant": "simple",
+      "n": 6,
+      "success": 6,
+      "wrong": 0,
+      "abstain": 0,
+      "timeout": 0,
+      "error": 0,
+      "text_available": 0,
+      "text_contains": 0,
+      "ax_available": 0,
+      "ax_contains": 0,
+      "full": 0,
+      "pdf": 0
+    },
+    {
+      "engine": "chromium",
+      "variant": "original",
+      "n": 6,
+      "success": 6,
+      "wrong": 0,
+      "abstain": 0,
+      "timeout": 0,
+      "error": 0,
+      "text_available": 6,
+      "text_contains": 6,
+      "ax_available": 6,
+      "ax_contains": 6,
+      "full": 6,
+      "pdf": 6
+    },
+    {
+      "engine": "chromium",
+      "variant": "simple",
+      "n": 6,
+      "success": 6,
+      "wrong": 0,
+      "abstain": 0,
+      "timeout": 0,
+      "error": 0,
+      "text_available": 6,
+      "text_contains": 6,
+      "ax_available": 6,
+      "ax_contains": 6,
+      "full": 0,
+      "pdf": 0
+    },
+    {
+      "engine": "firefox",
+      "variant": "original",
+      "n": 6,
+      "success": 6,
+      "wrong": 0,
+      "abstain": 0,
+      "timeout": 0,
+      "error": 0,
+      "text_available": 6,
+      "text_contains": 6,
+      "ax_available": 6,
+      "ax_contains": 6,
+      "full": 6,
+      "pdf": 0
+    },
+    {
+      "engine": "firefox",
+      "variant": "simple",
+      "n": 6,
+      "success": 6,
+      "wrong": 0,
+      "abstain": 0,
+      "timeout": 0,
+      "error": 0,
+      "text_available": 6,
+      "text_contains": 6,
+      "ax_available": 6,
+      "ax_contains": 6,
+      "full": 0,
+      "pdf": 0
+    },
+    {
+      "engine": "lightpanda",
+      "variant": "original",
+      "n": 6,
+      "success": 6,
+      "wrong": 0,
+      "abstain": 0,
+      "timeout": 0,
+      "error": 0,
+      "text_available": 0,
+      "text_contains": 0,
+      "ax_available": 0,
+      "ax_contains": 0,
+      "full": 0,
+      "pdf": 0
+    },
+    {
+      "engine": "lightpanda",
+      "variant": "simple",
+      "n": 6,
+      "success": 6,
+      "wrong": 0,
+      "abstain": 0,
+      "timeout": 0,
+      "error": 0,
+      "text_available": 0,
+      "text_contains": 0,
+      "ax_available": 0,
+      "ax_contains": 0,
+      "full": 0,
+      "pdf": 0
+    }
+  ],
+  "timing": {
+    "blood": {
+      "cold": {
+        "n": 12,
+        "p50_ms": 2.423236000000543,
+        "p95_ms": 3.804619000000457,
+        "p99_ms": null,
+        "peak_sample_kib": 145328,
+        "service_rate_hz": 381.9317509603835
+      },
+      "warm": null
+    },
+    "chromium": {
+      "cold": {
+        "n": 1,
+        "p50_ms": 348.210596,
+        "p95_ms": 348.210596,
+        "p99_ms": null,
+        "peak_sample_kib": 1394616,
+        "service_rate_hz": 2.8718253019503175
+      },
+      "warm": {
+        "n": 11,
+        "p50_ms": 28.271854000000076,
+        "p95_ms": 33.74782000000005,
+        "p99_ms": null,
+        "peak_sample_kib": 1568328,
+        "service_rate_hz": 35.48265814759443
+      }
+    },
+    "firefox": {
+      "cold": {
+        "n": 1,
+        "p50_ms": 966.2211179999999,
+        "p95_ms": 966.2211179999999,
+        "p99_ms": null,
+        "peak_sample_kib": 959612,
+        "service_rate_hz": 1.0349597844331115
+      },
+      "warm": {
+        "n": 11,
+        "p50_ms": 40.58441800000037,
+        "p95_ms": 171.50436999999965,
+        "p99_ms": null,
+        "peak_sample_kib": 1164924,
+        "service_rate_hz": 19.486956341996986
+      }
+    },
+    "lightpanda": {
+      "cold": {
+        "n": 12,
+        "p50_ms": 9.236409999999523,
+        "p95_ms": 9.587135000000671,
+        "p99_ms": null,
+        "peak_sample_kib": 156468,
+        "service_rate_hz": 108.34312386505296
+      },
+      "warm": null
+    }
+  }
+}

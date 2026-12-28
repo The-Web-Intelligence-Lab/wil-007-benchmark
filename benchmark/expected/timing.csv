@@ -1,0 +1,9 @@
+engine,mode,n,p50,p95,p99,peak_sample_kib,requests_per_service_second
+blood,cold,60,3.45,5.386,,152160,279.338
+blood,warm,0,,,,,
+chromium,cold,5,426.7,,,1392560,2.467
+chromium,warm,55,34.584,44.432,,1611172,27.802
+firefox,cold,5,1200.238,,,963528,0.856
+firefox,warm,55,47.16,58.84,,1163668,19.072
+lightpanda,cold,60,11.758,13.93,,162104,84.317
+lightpanda,warm,0,,,,,

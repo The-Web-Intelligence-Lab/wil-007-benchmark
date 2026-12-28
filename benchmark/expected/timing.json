@@ -1,0 +1,82 @@
+[
+ {
+  "engine": "blood",
+  "mode": "cold",
+  "n": 60,
+  "p50": 3.45,
+  "p95": 5.386,
+  "p99": null,
+  "peak_sample_kib": 152160,
+  "requests_per_service_second": 279.338
+ },
+ {
+  "engine": "blood",
+  "mode": "warm",
+  "n": 0,
+  "p50": null,
+  "p95": null,
+  "p99": null,
+  "peak_sample_kib": null,
+  "requests_per_service_second": null
+ },
+ {
+  "engine": "chromium",
+  "mode": "cold",
+  "n": 5,
+  "p50": 426.7,
+  "p95": null,
+  "p99": null,
+  "peak_sample_kib": 1392560,
+  "requests_per_service_second": 2.467
+ },
+ {
+  "engine": "chromium",
+  "mode": "warm",
+  "n": 55,
+  "p50": 34.584,
+  "p95": 44.432,
+  "p99": null,
+  "peak_sample_kib": 1611172,
+  "requests_per_service_second": 27.802
+ },
+ {
+  "engine": "firefox",
+  "mode": "cold",
+  "n": 5,
+  "p50": 1200.238,
+  "p95": null,
+  "p99": null,
+  "peak_sample_kib": 963528,
+  "requests_per_service_second": 0.856
+ },
+ {
+  "engine": "firefox",
+  "mode": "warm",
+  "n": 55,
+  "p50": 47.16,
+  "p95": 58.84,
+  "p99": null,
+  "peak_sample_kib": 1163668,
+  "requests_per_service_second": 19.072
+ },
+ {
+  "engine": "lightpanda",
+  "mode": "cold",
+  "n": 60,
+  "p50": 11.758,
+  "p95": 13.93,
+  "p99": null,
+  "peak_sample_kib": 162104,
+  "requests_per_service_second": 84.317
+ },
+ {
+  "engine": "lightpanda",
+  "mode": "warm",
+  "n": 0,
+  "p50": null,
+  "p95": null,
+  "p99": null,
+  "peak_sample_kib": null,
+  "requests_per_service_second": null
+ }
+]

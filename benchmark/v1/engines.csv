@@ -1,0 +1,9 @@
+engine,variant,n,success,wrong,abstain,timeout,error,text_available,text_contains,ax_available,ax_contains,full,pdf
+blood,original,6,6,0,0,0,0,0,0,0,0,0,0
+blood,simple,6,6,0,0,0,0,0,0,0,0,0,0
+chromium,original,6,6,0,0,0,0,6,6,6,6,6,6
+chromium,simple,6,6,0,0,0,0,6,6,6,6,0,0
+firefox,original,6,6,0,0,0,0,6,6,6,6,6,0
+firefox,simple,6,6,0,0,0,0,6,6,6,6,0,0
+lightpanda,original,6,6,0,0,0,0,0,0,0,0,0,0
+lightpanda,simple,6,6,0,0,0,0,0,0,0,0,0,0

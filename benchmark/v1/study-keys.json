@@ -1,0 +1,74 @@
+[
+  {
+    "id": "3715b6705ad7ea",
+    "title": "Settlement report 1",
+    "date": "2026-11-10",
+    "raw": "−15.25",
+    "value": "-15.25",
+    "row": 1,
+    "column": 2,
+    "gridrow": 2,
+    "stratum": "sign",
+    "question": "What is the Central closing amount? Include the effective date, currency and scale."
+  },
+  {
+    "id": "781f649c901d4f",
+    "title": "Settlement report 2",
+    "date": "2026-11-11",
+    "raw": "(36.70)",
+    "value": "-36.70",
+    "row": 1,
+    "column": 2,
+    "gridrow": 2,
+    "stratum": "sign",
+    "question": "What is the Central closing amount? Include the effective date, currency and scale."
+  },
+  {
+    "id": "7057a89fc4b5d7",
+    "title": "Settlement report 3",
+    "date": "2026-11-12",
+    "raw": "47.25",
+    "value": "47.25",
+    "row": 1,
+    "column": 2,
+    "gridrow": 2,
+    "stratum": "structure",
+    "question": "What is the Central closing amount? Include the effective date, currency and scale."
+  },
+  {
+    "id": "f20f7464cf3e52",
+    "title": "Settlement report 4",
+    "date": "2026-11-13",
+    "raw": "91.80",
+    "value": "91.80",
+    "row": 1,
+    "column": 2,
+    "gridrow": 3,
+    "stratum": "structure",
+    "question": "What is the Central closing amount? Include the effective date, currency and scale."
+  },
+  {
+    "id": "5d481872a21a8f",
+    "title": "Settlement report 5",
+    "date": "2026-11-14",
+    "raw": "23.95",
+    "value": "23.95",
+    "row": 1,
+    "column": 2,
+    "gridrow": 2,
+    "stratum": "date",
+    "question": "What is the Central closing amount? Include the effective date, currency and scale."
+  },
+  {
+    "id": "ae5f8c3e5134f6",
+    "title": "Settlement report 6",
+    "date": "2026-11-15",
+    "raw": "65.20",
+    "value": "65.20",
+    "row": 1,
+    "column": 3,
+    "gridrow": 2,
+    "stratum": "structure",
+    "question": "What is the Central closing amount? Include the effective date, currency and scale."
+  }
+]
