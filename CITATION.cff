@@ -1,19 +1,17 @@
 cff-version: 1.2.0
-message: "Cite this software version and the paper when discussing its results."
+message: Cite the software release below. Use the separate unpublished manuscript
+  entry in CITATION.bib when discussing the paper. Apache-2.0 applies to code and
+  CC-BY-4.0 to original content.
 type: software
-title: "WIL-007 Benchmark"
-version: "1.0.0-rc.2"
+title: WIL-007 Benchmark
+version: 1.0.0-rc.2
 authors:
-  - given-names: Jerry Davis
-    family-names: NDJANA MENGUE
-    affiliation: The Web Intelligence Lab
+- given-names: Jerry Davis
+  family-names: NDJANA MENGUE
+  affiliation: The Web Intelligence Lab
+  orcid: https://orcid.org/0009-0009-5983-1152
 license: Apache-2.0
-preferred-citation:
-  type: unpublished
-  title: "Right Amount, Wrong Cell? Evidence Attribution in Financial Tables Across Browser Engines and Automated Readers"
-  authors:
-    - given-names: Jerry Davis
-      family-names: NDJANA MENGUE
-  year: 2026
-  license: CC-BY-4.0
-  notes: "Preprint in preparation"
+date-released: '2026-12-28'
+repository-code: https://github.com/The-Web-Intelligence-Lab/wil-007-benchmark
+url: https://zenodo.org/records/25729759
+doi: 10.5281/zenodo.25729759
